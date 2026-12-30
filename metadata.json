@@ -1,0 +1,6 @@
+{
+  "name": "EduGuide AI – Hướng nghiệp thông minh",
+  "description": "Ứng dụng hướng nghiệp hỗ trợ học sinh trúng tuyển lớp 10 Đà Nẵng lựa chọn tổ hợp môn học GDPT 2018 theo định hướng nghề nghiệp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
